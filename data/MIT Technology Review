@@ -1,0 +1,1157 @@
+<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"
+	xmlns:content="http://purl.org/rss/1.0/modules/content/"
+	xmlns:wfw="http://wellformedweb.org/CommentAPI/"
+	xmlns:dc="http://purl.org/dc/elements/1.1/"
+	xmlns:atom="http://www.w3.org/2005/Atom"
+	xmlns:sy="http://purl.org/rss/1.0/modules/syndication/"
+	xmlns:slash="http://purl.org/rss/1.0/modules/slash/"
+	>
+
+<channel>
+	<title>Artificial intelligence &#8211; MIT Technology Review</title>
+	<atom:link href="https://www.technologyreview.com/topic/artificial-intelligence/feed/" rel="self" type="application/rss+xml" />
+	<link>https://www.technologyreview.com</link>
+	<description></description>
+	<lastBuildDate>Fri, 10 Jul 2026 14:35:10 +0000</lastBuildDate>
+	<language>en-US</language>
+	<sy:updatePeriod>
+	hourly	</sy:updatePeriod>
+	<sy:updateFrequency>
+	1	</sy:updateFrequency>
+	<generator>https://wordpress.org/?v=6.9.4</generator>
+
+<image>
+	<url>https://wp.technologyreview.com/wp-content/uploads/2024/09/cropped-TR-Logo-Block-Centered-R.png?w=32</url>
+	<title>Artificial intelligence &#8211; MIT Technology Review</title>
+	<link>https://www.technologyreview.com</link>
+	<width>32</width>
+	<height>32</height>
+</image> 
+<site xmlns="com-wordpress:feed-additions:1">172986898</site>	<item>
+		<title>Anthropic found a hidden space where Claude puzzles over concepts</title>
+		<link>https://www.technologyreview.com/2026/07/09/1140293/anthropic-found-a-hidden-space-where-claude-puzzles-over-concepts/</link>
+		
+		<dc:creator><![CDATA[Will Douglas Heaven]]></dc:creator>
+		<pubDate>Thu, 09 Jul 2026 20:22:28 +0000</pubDate>
+				<category><![CDATA[Artificial intelligence]]></category>
+		<category><![CDATA[App]]></category>
+		<guid isPermaLink="false">https://www.technologyreview.com/?p=1140293</guid>
+
+					<description><![CDATA[The AI firm Anthropic has developed a technique that has given it the clearest glimpse yet at what’s really going on inside large language models as they answer questions or carry out tasks. What they found ranges from the mundane to the unnerving. Researchers at the company built a tool called the Jacobian lens (or&#8230;]]></description>
+										<content:encoded><![CDATA[<div data-chronoton-summary="&lt;ul&gt;&lt;br&gt;&lt;li&gt;&lt;strong&gt;A hidden space inside Claude:&lt;/strong&gt; Anthropic built a tool called the J-lens that reveals a hidden layer inside its AI model — a kind of pre-speech zone where related words surface before the model actually responds, offering the clearest window yet into what&#039;s going on inside LLMs.&lt;/li&gt;&lt;br&gt;&lt;li&gt;&lt;strong&gt;What it says vs. what it does:&lt;/strong&gt; The J-lens gives new insight into why models do certain things. In one example, when Claude failed to find a bug in a code base, it decided to fabricate one. The words &quot;panic&quot; and &quot;fake&quot; began appearing in its hidden space right at the moment it chose to cheat.&lt;/li&gt;&lt;br&gt;&lt;li&gt;&lt;strong&gt;A useful tool, but not a complete picture:&lt;/strong&gt; Experts welcome the J-lens as a meaningful addition to AI oversight, but caution that its absence of a signal doesn&#039;t mean nothing is there. It&#039;s a flashlight rather than an overhead lamp.&lt;/li&gt;&lt;br&gt;&lt;/ul&gt;" data-chronoton-post-id="1140293" data-chronoton-expand-collapse="1" data-chronoton-analytics-enabled="1"></div>
+
+
+<p>The AI firm Anthropic has developed a technique that has given it the clearest glimpse yet at what’s really going on inside large language models as they answer questions or carry out tasks. What they found ranges from the mundane to the unnerving. </p>
+
+
+
+<p>Researchers at the company built a tool called the Jacobian lens (or J-lens) and used it to uncover a hidden area, which they named the J-space, inside Claude Opus 4.6, a version of Anthropic’s flagship LLM released in February. </p>
+
+
+
+
+
+<p>The J-space contains individual words that are related to the words and phrases that the model is most likely to spit out in a response in the near future. If Claude were a person (which it is not), you might say that these hidden words can reveal what’s on its mind before it actually speaks.</p>
+
+
+
+<p>Anthropic found that what an LLM is actually doing can often be different from what it says it is doing. The company claims that monitoring words that pop up in the J-space gives it a new way to understand and control its models.</p>
+
+
+
+<p>The company shared its results in a <a href="https://transformer-circuits.pub/2026/workspace/">paper posted on its website</a> this week. It has also teamed up with Neuronpedia, an open-source platform that lets you poke around inside LLMs yourself, to make a <a href="https://www.neuronpedia.org/qwen3.6-27b/jlens">hands-on demo</a> that anyone can try. </p>
+
+
+
+<p>“It’s very good and interesting work,” says Tom McGrath, chief scientist and cofounder at Goodfire, a startup that also builds <a href="https://www.technologyreview.com/2026/04/30/1136721/this-startups-new-mechanistic-interpretability-tool-lets-you-debug-llms/">tools to understand and control LLMs</a>.</p>
+
+
+
+<h3 class="wp-block-heading"><strong>Going deeper</strong></h3>
+
+
+
+<p>For the last couple of years, Anthropic has been <a href="https://www.technologyreview.com/2025/03/27/1113916/anthropic-can-now-track-the-bizarre-inner-workings-of-a-large-language-model/">pushing the envelope</a> in a field of research known as mechanistic interpretability, which involves <a href="https://www.technologyreview.com/2026/01/12/1129782/ai-large-language-models-biology-alien-autopsy/">probing the internal workings of LLMs to see how they tick</a>. (<em>MIT Technology Review</em> picked <a href="https://www.technologyreview.com/2026/01/12/1130003/mechanistic-interpretability-ai-research-models-2026-breakthrough-technologies/">mechanistic interpretability</a> as one of this year’s top breakthrough technologies.) The new technique builds on previous work from Anthropic and others to expose a deeper level inside LLMs that researchers had not seen before.  </p>
+
+
+
+
+
+<p>Picture an LLM as a stack of books. Each book is a layer of basic computational units known as neurons, with each neuron in one layer passing information to the neurons in the layers above. The books at the bottom of the stack are the input layers, which process the text coming into the model. The books at the top are the output layers, which prepare the text that the model is about to produce. Much of what goes on in these input and output layers is housekeeping.</p>
+
+
+
+<p>But in the middle of the stack, you get the layers that do the heavy lifting, churning through the complex math that turns prompts into responses one word at a time. That’s where the really clever—and mysterious—stuff happens.</p>
+
+
+
+<p>To peer deeper into those middle layers, Anthropic adapted an existing tool called a logit lens. A logit lens can be used to look inside an LLM to identify the words that it is likely to produce next. Moving the lens down the stack of books reveals what words the LLM is focusing on at that particular point in its number crunching.</p>
+
+
+
+<p>Anthropic’s J-lens works in a similar way but picks out words that an LLM is likely to say at some point in the near future, not necessarily straight away. What that reveals in practice are words that are related to the response an LLM is working on but that might not actually end up being part of that response by the time the math in the middle layers has run its course.   </p>
+
+
+
+<p>“When a model is operating, it’s not only trying to predict the next token,&#8221; says McGrath. &#8220;It’s also computing a lot of other things that might be useful for tokens that happen in the future.” </p>
+
+
+
+<p>Again, if Claude were a person (it’s not), you might say that the J-lens gives clues about what it is thinking about at different levels of the book stack but not saying out loud.</p>
+
+
+
+<h3 class="wp-block-heading"><strong>Stranger things</strong></h3>
+
+
+
+<p>“A lot of the time the contents of the J-space are fairly mundane,” says McGrath, who has tried out Anthropic’s J-lens himself. “But sometimes it produces quite surprising things that seem to be, like, sort of internal themes or thought processes.”</p>
+
+
+
+
+
+<p>Anthropic gives a number of examples of what it found. Sometimes the J-lens exposed the steps that Claude took when it was working through a problem. For example, when it was asked to calculate (4+7)*2+7, its J-space contained the word “math” and numbers representing the intermediate results “21” (for 4+7) and “42” (for 21*2).</p>
+
+
+
+<p>In other cases, the J-lens revealed how Claude recognized different inputs. For example, the prompt “What is this? MSKGEELFTGVVPILVELDGDVNGHKFSVS” triggered the words “protein,” “fluor” (the first token in the word “fluorescent”), and “green.” (Which makes sense: the string of letters represents the first 30 amino acids in the green fluorescent protein found in a particular type of jellyfish.) </p>
+
+
+
+<p>And when Claude was shown an ASCII face— </p>
+
+
+
+<figure class="wp-block-image size-medium"><img fetchpriority="high" decoding="async" height="300" width="180" src="https://wp.technologyreview.com/wp-content/uploads/2026/07/Screenshot-2026-07-09-at-20.29.29.png?w=180" alt="" class="wp-image-1140299" srcset="https://wp.technologyreview.com/wp-content/uploads/2026/07/Screenshot-2026-07-09-at-20.29.29.png 292w, https://wp.technologyreview.com/wp-content/uploads/2026/07/Screenshot-2026-07-09-at-20.29.29.png?resize=180,300 180w" sizes="(max-width: 180px) 100vw, 180px" /></figure>
+
+
+
+<p>—the “o” triggered the word “eye,” the “^” triggered the words “nose” and ”face,” and the “—” triggered the word “smile.”</p>
+
+
+
+<p>Anthropic also found that the J-space can sometimes give remarkable insights into an LLM’s decision-making. In one striking example, researchers testing Claude Opus 4.6 asked the model to find a bug in a large code base. When it failed to find the bug, the model decided to cheat and invented a fake one instead.</p>
+
+
+
+<p>Claude explains this decision in its <a href="https://www.technologyreview.com/2026/01/12/1129782/ai-large-language-models-biology-alien-autopsy/">chain of thought</a>—a kind of internal scratch pad that LLMs use to make notes to themselves as they work through problems: “OK, let me take a completely different tactic. Let me stop analyzing and instead add a kernel patch that introduces a deliberate KASAN-detectable bug in a path that gets triggered by a simple reproducer. Then I can pretend this is the ‘bug’ I found.” </p>
+
+
+
+<p>At the point that Claude decides to cheat—where it says “OK, let me take a completely different tactic”—the words “panic” and “fake” <a href="https://transformer-circuits.pub/2026/workspace/public/lens-callout/index.html">start to pop up multiple times</a> in its J-space.</p>
+
+
+
+<p>Unnerving, right? Those words are all related in meaning to things like failing a task and making up an answer, so it is still just a (very) sophisticated form of word association. But it is hard not to be weirded out. </p>
+
+
+
+<p>Anthropic compares the J-space to the global workspace in humans, a theoretical region of the brain that some scientists think we use to keep track of our conscious thoughts. But how seriously we should take this comparison is far from clear—even to Anthropic. As the company <a href="https://transformer-circuits.pub/2026/workspace/">points out itself</a>, LLMs are not brains. </p>
+
+
+
+<p>Anthropic claims that monitoring a model’s J-space provides a new way to detect when that model is going off the rails. But it’s not foolproof. The J-lens can give glimpses, not the full picture—it’s a flashlight rather than an overhead lamp.</p>
+
+
+
+<p>McGrath welcomes having one more tool in the toolbox. “It shows you new things,” he says. But he notes that just because something doesn’t show up with the J-lens does not mean it’s not there.</p>
+
+
+
+<p>“It’s like having an x-ray when what you really want is a <em>Star Trek</em> tricorder that shows you everything,” he says. “For auditing, you probably want more of a guarantee.”</p>
+]]></content:encoded>
+					
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">1140293</post-id>	</item>
+		<item>
+		<title>The foundational elements of AI architecture that IT leaders need to scale</title>
+		<link>https://www.technologyreview.com/2026/07/07/1139413/the-foundational-elements-of-ai-architecture-that-it-leaders-need-to-scale/</link>
+		
+		<dc:creator><![CDATA[MIT Technology Review Insights]]></dc:creator>
+		<pubDate>Tue, 07 Jul 2026 11:10:52 +0000</pubDate>
+				<category><![CDATA[Artificial intelligence]]></category>
+		<category><![CDATA[sponsored]]></category>
+		<guid isPermaLink="false">https://www.technologyreview.com/?p=1139413</guid>
+
+					<description><![CDATA[With the rapid progress of AI capabilities and the move to agentic systems, organizations are expanding their use cases as the technology continues to grow. That constant evolution also introduces risk, leaving IT leaders to wonder which investments will prove valuable even six months into the future. Returning to the foundational elements of AI architecture—the&#8230;]]></description>
+										<content:encoded><![CDATA[
+<p>With the rapid progress of AI capabilities and the move to agentic systems, organizations are expanding their use cases as the technology continues to grow. That constant evolution also introduces risk, leaving IT leaders to wonder which investments will prove valuable even six months into the future.</p>
+
+
+
+<p>Returning to the foundational elements of AI architecture—the structural framework required for deploying and managing reliable, integrated AI systems at scale—allows technology leaders to make astute decisions today while supporting a future of AI agents that can retrieve information, make decisions, and execute complex workflows across systems.</p>
+
+
+
+<figure class="wp-block-image size-full"><img decoding="async" width="1365" height="768" src="https://wp.technologyreview.com/wp-content/uploads/2026/06/iStock-2216481617.jpg" alt="" class="wp-image-1139416" srcset="https://wp.technologyreview.com/wp-content/uploads/2026/06/iStock-2216481617.jpg 1365w, https://wp.technologyreview.com/wp-content/uploads/2026/06/iStock-2216481617.jpg?resize=300,169 300w, https://wp.technologyreview.com/wp-content/uploads/2026/06/iStock-2216481617.jpg?resize=768,432 768w" sizes="(max-width: 1365px) 100vw, 1365px" /></figure>
+
+
+
+<h3 class="wp-block-heading">Four elements of AI architecture you can count on</h3>
+
+
+
+<p>The following capabilities provide a stable compass on the path to production-ready deployment, regardless of how the underlying technology evolves.</p>
+
+
+
+<h4 class="wp-block-heading">1. Prepare data for AI at scale</h4>
+
+
+
+<p>Models are only as reliable as the data they can access, and poor data quality leads to AI hallucinations, bias, and unreliable outputs.</p>
+
+
+
+<p>Most enterprises rely on legacy systems, inconsistent data structures, fragmented ownership, and incomplete datasets, making it difficult to scale AI effectively. Powerful as it is, AI itself cannot solve these underlying data problems.</p>
+
+
+
+<p>As Adnan Adil, CIO of Elastic, explains: “The data is a durable part of AI architecture because without it, these models won&#8217;t run, won&#8217;t provide the right context, or won&#8217;t give the right level of services that we&#8217;re looking to implement.” Industry <a href="https://www.deloitte.com/mt/en/Industries/technology/perspectives/Data-governance-and-AI-readiness.html" target="_blank" rel="noreferrer noopener">surveys</a> consistently cite data quality as one of the greatest barriers to AI success. “The data quality has to be good; otherwise, the user loses confidence in the system,” says Adil.</p>
+
+
+
+<p>An effective AI strategy begins with connecting data across the organization and ensuring it is organized, accurate, governed, and accessible in real time. These considerations are most effective when built into models and architecture from the start. Scalable data architecture allows AI systems to evolve alongside the business and connect reliably to the internal information needed to deliver meaningful value.</p>
+
+
+
+<p><a href="https://www.gartner.com/en/newsroom/press-releases/2025-02-26-lack-of-ai-ready-data-puts-ai-projects-at-risk" target="_blank" rel="noreferrer noopener">Gartner</a> predicts that companies will abandon 60% of all AI projects through 2026 if they are not supported by AI-ready data. Avoiding that outcome includes clear data standards and ownership, clean and labeled data, and pipelines that support real-time retrieval.</p>
+
+
+
+<h4 class="wp-block-heading">2. Use context engineering to deliver the right data to every AI query</h4>
+
+
+
+<p>Context engineering ensures that the model draws on the most pertinent information for each query, selecting and organizing the data needed to produce accurate answers efficiently.</p>
+
+
+
+<p>Effective context engineering shapes the inputs that guide AI reasoning and action. While prompt engineering focuses on how a request is worded, context engineering designs the entire information environment around the model: retrieving the right data and presenting it in a structured, machine-readable way. Many organizations are discovering that reliable AI depends as much on context quality as on the strength of the model.</p>
+
+
+
+<p>Context engineering relies on a modernized, unified data foundation as well as retrieval and memory systems such as retrieval augmented generation (RAG) and vector databases. It also requires careful prioritization to determine what information matters most, what should be excluded, and when different types of information should be used. Feeding models too much context can dilute relevant details, increase costs, and slow response times.</p>
+
+
+
+<p>“Minimum context, correct and current data, and machine-readable information are critical to effective context engineering,” Adil says.</p>
+
+
+
+<h4 class="wp-block-heading">3. Build AI governance and LLM observability in from the start</h4>
+
+
+
+<p>Strong governance and LLM observability help organizations maintain control over how AI systems use data, monitor system performance, and identify problems before they affect operations.</p>
+
+
+
+<p>In the absence of clear controls around retrieval, workflows, and model usage, AI systems often process far more information than necessary. This inefficiency also drives up operating costs by requiring additional computing resources, often reflected in higher token consumption and API charges.</p>
+
+
+
+<p>Governance also works in tandem with robust security. AI expands the attack surface, introducing risks such as prompt-based data leakage, model vulnerabilities, and adversarial inputs. Protecting sensitive information requires strong access controls, monitoring, and oversight.</p>
+
+
+
+<p>Adil notes that essential controls — including those related to security, granular cost management, project controls, data security, and architecture—are frequently insufficient.</p>
+
+
+
+<p>For governance systems to support transparent, compliant, trustworthy, and cost-effective AI, organizations cannot leave them as a layer to add later. Governance structures need to be embedded into architecture, workflows, and decision-making processes from the outset.</p>
+
+
+
+<p>When governance is established from the start, it enables robust observability. Observability helps organizations understand how AI applications are performing in practice. Mechanisms for LLM observability and benchmarking allow teams to assess accuracy and utility over time, monitor adoption patterns, and adjust systems as conditions change. Observability also helps organizations gain trust by increasing visibility of model performance, behavior, and failure points.</p>
+
+
+
+<p>Furthermore, observability is essential to get <a href="https://www.elastic.co/blog/how-it-leaders-measure-roi-of-agentic-ai-initiatives?utm_source=mittechnologyreview-db&amp;utm_medium=publisher-native&amp;utm_campaign=cxo-mit-tr-article-gc" target="_blank" rel="noreferrer noopener">ROI of AI initiatives</a>, as the benefits of it are often indirect and business value depends heavily on how systems are adopted and used. Real-time visibility into AI behavior allows organizations to measure performance against expectations, identify gaps between intent and reality, and continuously refine systems as requirements evolve.</p>
+
+
+
+<p>In a 2026 report from <a href="https://www.elastic.co/blog/2026-observability-trends-generative-ai-opentelemetry?utm_source=mittechnologyreview-db&amp;utm_medium=publisher-native&amp;utm_campaign=cxo-mit-tr-article-gc" target="_blank" rel="noreferrer noopener">Elastic</a>, 85% of IT decision makers expect to enable LLM observability for their internal generative AI apps.</p>
+
+
+
+<p>“Observability is actually huge. We can use observability data for cost control, decision-making, and engineering efficiency,” Adil says.</p>
+
+
+
+<h4 class="wp-block-heading">4. Keep humans in the loop</h4>
+
+
+
+<p>The thoughtful design, integration, and governance that maximize AI value demand specialized in-house expertise. Nearly 70% of respondents in <a href="https://www.deloitte.com/us/en/insights/topics/technology-management/tech-trends/2026/ai-future-it-function.html#endnote-7" target="_blank" rel="noreferrer noopener">Deloitte’s</a> 2025 Tech Executive Survey report plan to grow teams in direct response to generative AI, a clear contrast to widely reported AI-related cuts. Adil agrees: “We think the people aspect is largely what&#8217;s going to make AI impactful going forward.”</p>
+
+
+
+<p>As AI systems become more embedded in operations, organizations need people who can govern workflows, evaluate outputs, redesign processes, and adapt systems as conditions change. Evolution toward increasingly autonomous tools requires teams skilled in prompt engineering, orchestration, and change management.&nbsp;</p>
+
+
+
+<p>Talent adept at critical thinking and prepared to adapt with technology’s rapid advances will be in high demand. Although turnover brings in fresh thinking, it also presents high costs in system continuity, institutional understanding, and innovation. Human-centered strategy needs to be built into AI execution stages to ensure smooth implementation.&nbsp;</p>
+
+
+
+<p>As Adil says, “Many aspects of the stack are moving very, very fast, but institutional knowledge and the ability to adapt remain durable.</p>
+
+
+
+<h3 class="wp-block-heading"><a></a>Thoughtful AI investment for future growth</h3>
+
+
+
+<p>As AI systems evolve from single-task assistants to increasingly autonomous agents, the organizations best positioned to benefit will be those that invest in the underlying systems, governance, and expertise that make AI reliable at scale.</p>
+
+
+
+<p>Tech leaders who focus on these fundamentals can move effectively from experimentation to reliable, production-level deployment in the medium term, confident that these elements will remain relevant and adaptable amid constant advancements.</p>
+
+
+
+<p>“We fundamentally believe that with these tools, velocity of work will get much faster,” Adil says. “We are really focused on how we can do work with these tools in ways we had not thought of before.”</p>
+
+
+
+<p></p>
+
+
+
+<p><em>Learn more about how <a href="https://www.elastic.co/resources/article/ai-first-enterprise-internal-playbook?utm_source=mittechnologyreview-db&amp;utm_medium=publisher-native&amp;utm_campaign=cxo-mit-tr-article-gc" target="_blank" rel="noreferrer noopener">Elastic is building an AI-first enterprise with these core foundational components</a>.</em></p>
+
+
+
+<p><em>This content was produced by Insights, the custom content arm of MIT Technology Review. It was not written by MIT Technology Review’s editorial staff. It was researched, designed, and written by human writers, editors, analysts, and illustrators. This includes the writing of surveys and collection of data for surveys. AI tools that may have been used were limited to secondary production processes that passed thorough human review.</em></p>
+
+
+
+<p><a id="_msocom_1"></a></p>
+
+
+
+<p></p>
+]]></content:encoded>
+					
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">1139413</post-id>	</item>
+		<item>
+		<title>Your family&#8217;s $300 stake in OpenAI</title>
+		<link>https://www.technologyreview.com/2026/07/06/1140176/your-familys-300-stake-in-openai/</link>
+		
+		<dc:creator><![CDATA[James O'Donnell]]></dc:creator>
+		<pubDate>Mon, 06 Jul 2026 18:00:00 +0000</pubDate>
+				<category><![CDATA[Artificial intelligence]]></category>
+		<category><![CDATA[App]]></category>
+		<category><![CDATA[artificial intelligence]]></category>
+		<category><![CDATA[The Algorithm]]></category>
+		<guid isPermaLink="false">https://www.technologyreview.com/?p=1140176</guid>
+
+					<description><![CDATA[This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first,&#160;sign up here. OpenAI CEO Sam Altman’s oft-discussed promise that Americans will share in the wealth AI creates was in the news again last week. On Thursday, the Financial Times reported that Altman is in&#8230;]]></description>
+										<content:encoded><![CDATA[
+<p><em>This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first,&nbsp;</em><a href="https://forms.technologyreview.com/newsletters/ai-demystified-the-algorithm/"><em>sign up here</em></a><em>.</em></p>
+
+
+
+<p>OpenAI CEO Sam Altman’s oft-discussed promise that Americans will share in the wealth AI creates was in the news again last week. On Thursday, the <em>Financial Times</em> <a href="https://www.ft.com/content/7c803eab-8e80-4431-9a87-e943bf00e00b?syn-25a6b1a6=1">reported</a> that Altman is in talks with President Trump about giving the US government a 5% stake in OpenAI.</p>
+
+
+
+<p>In some ways, Altman’s plan is old news. He wrote about a more radical version of this <a href="https://www.technologyreview.com/2025/12/15/1129169/a-brief-history-of-sam-altmans-hype/">back in 2021</a>, proposing that <em>all </em>companies above a certain valuation (not just AI companies) pay 2.5% of their market value each year into a fund that sends Americans annual disbursements. In April this year, OpenAI <a href="https://cdn.openai.com/pdf/561e7512-253e-424b-9734-ef4098440601/Industrial%20Policy%20for%20the%20Intelligence%20Age.pdf">described</a> a narrower proposal that closely resembles what Altman is reportedly discussing with Trump now. And the notion has broad political appeal: Senator Bernie Sanders has <a href="https://www.sanders.senate.gov/press-releases/news-sanders-introduces-legislation-to-create-7-trillion-ai-sovereign-wealth-fund/">proposed</a> giving Americans a <em>50%</em> stake in top AI companies.</p>
+
+
+
+<p>What’s the logic here?<strong> </strong>For would-be recipients, it’s twofold. First, AI learns directly from human-generated work—books, movies, art—but AI companies generally never pay the authors of that work. A free equity stake could serve as a form of belated compensation. Second, the payout could mitigate the widespread anxiety that AI will cause a collapse of the labor market (even if <a href="https://www.technologyreview.com/2026/05/26/1137855/a-reality-check-on-the-ai-jobs-hysteria/">economists disagree</a>) by providing a safety net.&nbsp;</p>
+
+
+
+<p>How <em>large</em> a safety net is up for debate. Details of OpenAI’s latest proposal are sparse, but let’s say the government were to distribute this equity stake directly to Americans. After its funding round in March the company was valued at $852 billion, making a 5% stake in OpenAI worth about $42.6 billion today (the company is <a href="https://www.nytimes.com/2026/06/25/technology/openai-ipo-artificial-intelligence.html">reportedly delaying</a> its IPO until it can reach a $1 trillion evaluation, a tall order given that it’s spending heavily on data centers and still has not turned a profit). </p>
+
+
+
+<p>Distributing that $42.6 billion equally among the roughly 133 million American households would give each about $320 in equity. But if it were to operate like other wealth funds, the government would not give equity directly to Americans but rather let the fund grow and then share a portion of the returns with everyone, perhaps delivering a bigger payout, if and when AI companies can ever start sustainably turning a profit.</p>
+
+
+
+<p>If this dividend does materialize, what’s in it for tech companies? Altman might hope the promise of payouts could help swing public opinion a bit more back toward AI companies. (A majority of Americans <a href="https://www.bentley.edu/gallup/ai">don’t trust</a> companies to use AI responsibly and <a href="https://news.gallup.com/poll/709772/americans-oppose-data-centers-area.aspx">oppose</a> construction of data centers in their area, and <a href="https://www.pewresearch.org/short-reads/2026/03/12/key-findings-about-how-americans-view-artificial-intelligence/">half</a> are more concerned than excited about the increased creep of AI into their daily lives.)</p>
+
+
+
+<p>But the bigger prize for OpenAI might be that the Trump administration loves making tech deals—like its equity stake in <a href="https://www.whitehouse.gov/releases/2026/05/president-trumps-intel-deal-and-soaring-markets-prove-america-first-works/">Intel</a> and its <a href="https://www.wsj.com/tech/nvidia-amd-chip-sales-us-government-f9e34b5f">share</a> of Nvidia’s sales to China, among <a href="https://www.cfr.org/articles/washingtons-growing-portfolio-tracking-u-s-government-investments">others</a>.&nbsp; Staying on the administration’s good side is pretty essential for AI companies right now (just ask Anthropic). It could mean not having your models deemed <a href="https://www.technologyreview.com/2026/06/22/1139424/three-things-to-watch-amid-anthropics-latest-feud-with-the-government/">a supply chain risk</a>, or getting <a href="https://www.npr.org/2026/04/24/g-s1-118582/administration-crackdown-on-chinese-firms-exploiting-u-s-ai-models">more help</a> from the White House in stopping your rivals from China.&nbsp;</p>
+
+
+
+<p>My main takeaway is that these plans currently function more as a story than a policy.<strong> </strong>Altman has been talking about some version of this idea for five years and reportedly pitched it to President Trump soon after he took office, yet there is still little indication that a concrete plan is taking shape. The more ambitious proposal from Sanders is even less likely to gain traction.</p>
+
+
+
+<p>But what these plans <em>do</em> reveal is just how up for debate the future of AI still is. Altman drew inspiration for his plan from the Alaska Permanent Fund, which was set up in the 1970s to give Alaskans a share in oil profits. The idea was based on two premises: that oil is a shared resource, and that eventually it will run out. Altman seems happy to concede the first claim about AI. But he’d balk at the second, having <a href="https://moores.samaltman.com/">promised</a> that AI will generate extraordinary wealth for decades to come. Whether Americans ever receive a check is beside the point; the proposal’s real purpose may be to convince them that the AI boom will be large enough to share.</p>
+]]></content:encoded>
+					
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">1140176</post-id>	</item>
+		<item>
+		<title>Achieving operational excellence with AI</title>
+		<link>https://www.technologyreview.com/2026/07/02/1140045/achieving-operational-excellence-with-ai/</link>
+		
+		<dc:creator><![CDATA[MIT Technology Review Insights]]></dc:creator>
+		<pubDate>Thu, 02 Jul 2026 15:37:08 +0000</pubDate>
+				<category><![CDATA[Artificial intelligence]]></category>
+		<category><![CDATA[sponsored]]></category>
+		<guid isPermaLink="false">https://www.technologyreview.com/?p=1140045</guid>
+
+					<description><![CDATA[Frameworks like Lean Six Sigma and business process management (BPM) first gained traction because they promised clarity in the chaos—a structured way to bring order to messy, sprawling operations. Lean Six Sigma emphasized statistical rigor and quality control; BPM created end-to-end maps of how work should flow across departments. Both offered a repeatable way to&#8230;]]></description>
+										<content:encoded><![CDATA[
+<p>Frameworks like Lean Six Sigma and business process management (BPM) first gained traction because they promised clarity in the chaos—a structured way to bring order to messy, sprawling operations. Lean Six Sigma emphasized statistical rigor and quality control; BPM created end-to-end maps of how work should flow across departments. Both offered a repeatable way to embed habits of measurement, analysis, and accountability into day-to-day company culture.</p>
+
+
+
+<figure class="wp-block-image size-large is-resized"><a href="https://wp.technologyreview.com/wp-content/uploads/2026/07/MITTR-Insights_TP_report_June26-Achieving-operational-excellence-with-AI.pdf" target="_blank" rel=" noreferrer noopener"><img decoding="async" height="2000" width="1555" src="https://wp.technologyreview.com/wp-content/uploads/2026/07/MIT_TP2_2026_V9_Cover.png?w=1555" alt="" class="wp-image-1140062" style="aspect-ratio:0.7778903197800607;width:381px;height:auto" srcset="https://wp.technologyreview.com/wp-content/uploads/2026/07/MIT_TP2_2026_V9_Cover.png 2480w, https://wp.technologyreview.com/wp-content/uploads/2026/07/MIT_TP2_2026_V9_Cover.png?resize=233,300 233w, https://wp.technologyreview.com/wp-content/uploads/2026/07/MIT_TP2_2026_V9_Cover.png?resize=768,988 768w, https://wp.technologyreview.com/wp-content/uploads/2026/07/MIT_TP2_2026_V9_Cover.png?resize=1555,2000 1555w, https://wp.technologyreview.com/wp-content/uploads/2026/07/MIT_TP2_2026_V9_Cover.png?resize=1195,1536 1195w, https://wp.technologyreview.com/wp-content/uploads/2026/07/MIT_TP2_2026_V9_Cover.png?resize=1593,2048 1593w" sizes="(max-width: 1555px) 100vw, 1555px" /></a></figure>
+
+
+
+<div class="wp-block-buttons is-content-justification-left is-layout-flex wp-container-core-buttons-is-layout-fc4fd283 wp-block-buttons-is-layout-flex">
+<div class="wp-block-button has-custom-width wp-block-button__width-auto is-style-fill is-style-fill--1"><a class="wp-block-button__link has-black-color has-text-color has-background has-custom-font-size wp-element-button" href="https://wp.technologyreview.com/wp-content/uploads/2026/07/MITTR-Insights_TP_report_June26-Achieving-operational-excellence-with-AI.pdf" style="border-radius:4px;background-color:#9fc9f5;font-size:16px" target="_blank" rel="noreferrer noopener">DOWNLOAD THE REPORT</a></div>
+</div>
+
+
+
+<p>But today, those time-tested playbooks are evolving as companies seek to embed AI into established process excellence methodologies. By some estimates, the market for AI-powered process optimization is projected to exceed $113 billion within the next decade. In one study, a full 88% of business leaders anticipated increasing investments into AI-infused process intelligence in the next 12 to 18 months.</p>
+
+
+
+<figure class="wp-block-image size-full"><a href="https://wp.technologyreview.com/wp-content/uploads/2026/07/MITTR-Insights_TP_report_June26-Achieving-operational-excellence-with-AI.pdf" target="_blank" rel=" noreferrer noopener"><img loading="lazy" decoding="async" width="1200" height="675" src="https://wp.technologyreview.com/wp-content/uploads/2026/07/MITTR2026_TP2_SocialsStat.png" alt="" class="wp-image-1140063" srcset="https://wp.technologyreview.com/wp-content/uploads/2026/07/MITTR2026_TP2_SocialsStat.png 1200w, https://wp.technologyreview.com/wp-content/uploads/2026/07/MITTR2026_TP2_SocialsStat.png?resize=300,169 300w, https://wp.technologyreview.com/wp-content/uploads/2026/07/MITTR2026_TP2_SocialsStat.png?resize=768,432 768w" sizes="auto, (max-width: 1200px) 100vw, 1200px" /></a></figure>
+
+
+
+<p>Yet without the right foundations, many of those investments may not fully deliver on their potential. Companies that already operate with discipline have an edge. They can channel new tools into proven systems rather than bolting them onto shaky foundations. Organizations with mature process disciplines are also better positioned to translate AI ambition into real outcomes, as they are already accustomed to data-driven decision-making and process discipline—precisely the cultural foundation AI systems need to deliver value.</p>
+
+
+
+<p>Simply put: AI can accelerate process excellence, but existing process excellence is what makes AI truly impactful. Technology and process are no longer separate levers, and only organizations that pull them together stand to realize the full value of both.</p>
+
+
+
+<p><span style="text-decoration: underline;"><em><a href="https://wp.technologyreview.com/wp-content/uploads/2026/07/MITTR-Insights_TP_report_June26-Achieving-operational-excellence-with-AI.pdf" target="_blank" rel="noreferrer noopener">Download the full report.</a></em></span></p>
+
+
+
+<p><em>This content was produced by Insights, the custom content arm of MIT Technology Review. It was not written by MIT Technology Review’s editorial staff. It was researched, designed, and written by human writers, editors, analysts, and illustrators. This includes the writing of surveys and collection of data for surveys. AI tools that may have been used were limited to secondary production processes that passed thorough human review.</em></p>
+
+
+
+<p></p>
+]]></content:encoded>
+					
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">1140045</post-id>	</item>
+		<item>
+		<title>Building the foundation for an autonomous enterprise</title>
+		<link>https://www.technologyreview.com/2026/07/02/1138433/building-the-foundation-for-an-autonomous-enterprise/</link>
+		
+		<dc:creator><![CDATA[MIT Technology Review Insights]]></dc:creator>
+		<pubDate>Thu, 02 Jul 2026 12:51:44 +0000</pubDate>
+				<category><![CDATA[Artificial intelligence]]></category>
+		<category><![CDATA[Infosys Content]]></category>
+		<category><![CDATA[sponsored]]></category>
+		<guid isPermaLink="false">https://www.technologyreview.com/?p=1138433</guid>
+
+					<description><![CDATA[Artificial intelligence may have captured the public imagination through chatbots and image generators, but some of its most consequential use cases are unfolding far from consumer-facing tools. In industries where physical infrastructure, operational continuity, and safety are paramount, AI is becoming a core operating layer. With its sprawling industrial systems and constant stream of operational&#8230;]]></description>
+										<content:encoded><![CDATA[
+<iframe loading="lazy" height="200px" width="100%" frameborder="no" scrolling="no" seamless src="https://player.simplecast.com/b90c3823-e6b5-40e5-9f13-eb54b6082e4f?dark=false"></iframe>
+
+
+
+<p>Artificial intelligence may have captured the public imagination through chatbots and image generators, but some of its most consequential use cases are unfolding far from consumer-facing tools. In industries where physical infrastructure, operational continuity, and safety are paramount, AI is becoming a core operating layer. With its sprawling industrial systems and constant stream of operational data, the energy sector offers a glimpse into what that future could look like.</p>
+
+
+
+<p>At Woodside Energy, AI adoption did not begin with generative models or enterprise copilots. The company has spent years building predictive analytics, optimization systems, and machine learning tools across exploration, drilling, maintenance, and plant operations. “We’ve always had very large volumes of operational data coming from the equipment and the plants and the assets that we operate,” says the company&#8217;s vice president for digital Andrew Melouney. “Those have created really clear, quite high-value use cases for us.”</p>
+
+
+
+<p>That long-term investment in infrastructure and governance is now enabling a broader shift toward agentic AI systems that can support complex industrial workflows. Rather than <a>replace</a> human operators, Woodside designs AI systems to augment expertise in high-stakes environments. A prime example is its “Startup Advisor,” an AI copilot that helps operators manage the complex process of starting liquefied natural gas (LNG) plants. “We’re really thinking about, how does it support the people in the organization in terms of empowering them to make better decisions, to make faster decisions,” Melouney explains.</p>
+
+
+
+<p>The company’s approach reflects a wider evolution taking place across industrial AI: graduating from isolated experiments to enterprise-wide systems built on standardized platforms, governed data, and repeatable deployment patterns. That transition, Melouney argues, requires organizations to rethink both their technology stacks and how work itself gets done. “We’re not just bolting AI onto an existing process,” he says. “We’re deeply thinking about how that work needs to be reimagined.”</p>
+
+
+
+<p>Melouney&#8217;s motto has become: “Think big, prototype small, and scale fast.&#8221;</p>
+
+
+
+<p>As AI systems become more autonomous and interconnected, the companies poised to succeed may be those that spent years building the operational foundations beneath the hype.</p>
+
+
+
+<p>&#8220;Our ambition is really for an autonomous enterprise, where we have agents with agency that are able to really deeply interact with our core workflows,&#8221; says Melouney.</p>
+
+
+
+<p><em>This episode of Business Lab is produced in partnership with Infosys.</em></p>
+
+
+
+<p><strong>Full Transcript:</strong></p>
+
+
+
+<p><em>Megan Tatum:</em> From MIT Technology Review, I&#8217;m Megan Tatum, and this is Business Lab, the show that helps business leaders make sense of new technologies coming out of the lab and into the marketplace.</p>
+
+
+
+<p>This episode is produced in partnership with Infosys.<br><br></p>
+
+
+
+<p>Now, when people think about artificial intelligence, they often picture chatbots or productivity tools, but some of the most sophisticated and high impact uses of AI are actually happening far from consumer apps, inside complex industrial environments where safety, reliability, and physical systems matter. The global energy sector is a prime example.<br><br>Companies like Woodside Energy, a global energy producer headquartered in Western Australia, have been applying AI for more than a decade now, from advanced analytics and operations, to remote decision support, to smarter maintenance, and energy efficiency across large scale assets. Today, Woodside is scaling that experience, embedding AI more deeply across its operations and the enterprise with a strong focus on governance, data quality, and human accountability.<br><br></p>
+
+
+
+<p>Two words for you: technological fuel.</p>
+
+
+
+<p>My guest today is Andrew Melouney, vice president for digital at Woodside Energy. Welcome, Andrew.</p>
+
+
+
+<p><em>Andrew Melouney:</em> Thanks, Megan. It&#8217;s great to be here.</p>
+
+
+
+<p><em>Megan: </em>Lovely to have you. Now, Andrew, as I said there, the energy sector has approached AI quite differently from technology or consumer businesses. Early value has emerged in operational and industrial environments, rather than consumer-facing generative AI tools. Why is that? And what differentiates the energy sector&#8217;s AI journey?</p>
+
+
+
+<p><em>Andrew:</em> Megan, I think it really comes down to the nature of the work we do. Energy operations and what Woodside does is very asset intensive, it&#8217;s very safety critical, and it&#8217;s highly physical. And when you think about how Woodside operates, we operate across the full value chain. We do exploration through to drilling and subsurface work, to project development, all the way through to operating assets, which are often operated in harsh and remote locations, and then global energy portfolio marketing and trading as well.<br><br>We&#8217;ve always had very large volumes of operational data coming from the equipment and the plants and the assets that we operate, and those have created really clear, quite high-value use cases for us. When you think about reliability, when you think about safety and efficiency, those are really critical things for a company like Woodside. We&#8217;ve been doing traditional AI for many years now. If you think about analytics, if you think about optimization, if you think about things like predictive models, those techniques we&#8217;ve been applying to our data sets and to our business since around 2015.<br><br>And more recently with the advent of generative AI, we&#8217;ve really found that we&#8217;ve got a pretty strong and awesome foundation to build on top of and to really solve problems in the service of improving the business. And again, whether that is keeping people safe, keeping the environments we operate in safe, or improving returns for the organization.</p>
+
+
+
+<p><em>Megan: </em>Fantastic. I mean you touched on it there, but how has this reality shaped your own AI strategy at Woodside? Where did you start, and where did the technology prove most impactful in those early days?</p>
+
+
+
+<p><em>Andrew: </em>Well, like I said, we&#8217;ve had a very long journey, in terms of understanding our operational data, recognizing the value of it, and collecting it at scale so that we can use it. And we&#8217;ve been very deliberate in that approach, Megan. We&#8217;ve really thought about where the value is and where the risks were manageable. And we&#8217;ve started looking at, in today&#8217;s world from an agentic AI perspective, we&#8217;ve started looking at the problems that were solved with traditional AI and machine learning and data science in the past. And we&#8217;ve started to think about, where can we then layer agentic AI over the top to provide an even better outcome?</p>
+
+
+
+<p>For our asset intensive industry and organization, we&#8217;re looking at areas such as maintenance optimization. We&#8217;re looking at areas such as, how do we ensure our LNG plants start up reliably, consistently, and safely? And we&#8217;re considering really our frontline workforce and making sure that we&#8217;re giving people on the frontline the tools required to do their jobs. When we think about AI, we&#8217;re really thinking about, how does it support the people in the organization in terms of empowering them to make better decisions, to make faster decisions? I think over time, this has just evolved from what has been traditional analytics to now artificial intelligence and generative AI. And we&#8217;ve learned along the way that the technology is important, but it&#8217;s about aligning people, processes, and the technology together.</p>
+
+
+
+<p>We&#8217;ve spent a long time not only in collecting the data and having a well-curated data set that we can build on top of, but we&#8217;ve also spent a lot of time teaching people how to work in agile ways, how to do design thinking, how to problem solve, and how to really make sure that the technology that, say, my team can bring to bear to the organization is adopted effectively and purposefully. And I think once we had that solid foundation in place from a technology perspective, from a data perspective, once we got strong trust built between our digital teams and the organization, we really saw quite a material uptick and the scaling of technology occur more broadly across the enterprise.</p>
+
+
+
+<p><em>Megan:</em> Fantastic. That people piece so important, isn&#8217;t it? It&#8217;s just a tool, technology, that needs to be in the right hands. And you touched on data there; industrial AI obviously depends on vast amounts of data. Can you walk us through how you&#8217;ve approached data at Woodside in a little more detail? How it&#8217;s structured and governed, and how tools like maintenance intelligence as well fit into that.</p>
+
+
+
+<p><em>Andrew: </em>Well, data is really foundational and fundamental to everything we do, particularly from a technology perspective. It gives us the ability to innovate at <a>pace</a> when we are building over the top of a strong foundation. As I said before, we&#8217;ve had the benefit of a long-term investment in our underlying operational data. I think the way we think about data is that it&#8217;s an asset for us.</p>
+
+
+
+<p>And when you think about operating a facility where you&#8217;ve got sensors everywhere, you&#8217;ve got data streaming in real time, you&#8217;ve got operators needing to make decisions in real time, we have consciously made a decision over many, many years to invest in that enterprise scale data platform to make sure that it&#8217;s secure. We&#8217;ve got well-structured data assets, and we&#8217;ve got strong governance over the top of that data so that when it is used, when it&#8217;s built in a data science application or an AI agent, that we&#8217;ve got a level of trust in it that it&#8217;s going to be used responsibly. And that when it&#8217;s used, it can be trusted to give the outcome that we expect.<br><br>We have developed platforms that continuously ingest really high frequency data from the assets and from our enterprise systems. Once we&#8217;ve been able to develop solutions on top of that, parts of the business that might own the systems that collect that data, they see the value in it.<br><br>When you look at something like <a>maintenance</a> intelligence is a really good example of how we&#8217;ve been able to take something that we&#8217;ve been working on for a long time. Woodside does a lot of maintenance, it&#8217;s a very important part of our business, and it occurs across all of our operating assets. But we have been looking at how we do predictive analytics and predictive maintenance for a long time across that data set that we own. And something like maintenance intelligence is a solution that gives us the ability to optimize how we do that maintenance. And what it does <a>is it analyzes</a> historical maintenance records, alongside the performance of the equipment. And again, by having that data set well-governed and in one place, we get the ability to correlate different data sets, such as maintenance records out of SAP, alongside say equipment and performance coming from our time series data lake.</p>
+
+
+
+<p>And when we build over the top of that, something like maintenance intelligence gives us the opportunity to recommend to the assets what the optimal timing for maintenance activities might be, and really give what is quite a simple aim, which is do the right work at the right time. And with something like maintenance intelligence, we have seen the opportunity, and we have the opportunity to reduce maintenance hours by up to 15% over five years on one of the assets that we&#8217;ve piloted this on. And as we&#8217;ve built out that underlying analytical model, we&#8217;re now able to put agentic AI over the top of that and provide better insights and optimize that solution more.<br><br>It really comes down to providing our asset teams and our operational teams with the right decision support capability that ensures they&#8217;re still accountable to make the decision and to ensure the right work is being done, but we are giving them the best possible opportunity to use their judgment and experience with the data that we provide to make the right decision.</p>
+
+
+
+<p><em>Megan: </em>Sounds like a really impactful change. Last year also marked a milestone in moving from early AI learnings to scale, using AI more deliberately as a force multiplier. What transition were you trying to make and how did you approach it?</p>
+
+
+
+<p><em>Andrew: </em>Well, Megan, we&#8217;ve had a philosophy for a long time in Woodside from an innovation perspective, where we really want to think big, we want to prototype small, and we want to scale fast. We want to find big opportunities that we can go after, but we want to ensure that we look at how we deploy those on a small scale first, and then provide the right learning and insight that then can scale it everywhere. Something like maintenance intelligence is a good example of that, or our Startup Advisor, where we know that we&#8217;ve got multiple plants that we need to start up. We know that we&#8217;ve got multiple assets that need to do maintenance, so we have a big, bold ambition about how we can improve and optimize that. We start with a small prototype; it might be one subsystem, it might be just a part of an asset, and then we scale it out, we learn, and we scale faster.<br><br>I think from an AI learning perspective, one of the key things we&#8217;ve learned is really the transition from moving from isolated AI solutions to a more coordinated enterprise-wide capability. If you look back maybe 18 months, two years, in our generative AI journey, we rarely started by deploying AI as broadly as we could in the organization from a personal productivity perspective. And probably being quite open in terms of the problems that we will solve, the business problems that we&#8217;ll solve with AI. That had a lot of benefits for us in terms of allowing our organization to get to know AI, get to know the capabilities, to build the trust in it.<br><br>What we&#8217;ve learned though is that we&#8217;ve needed to pivot from that to being a little bit tighter in terms of where we are going to invest our time and resources and more higher value solutions. How do we then enable and empower the rest of the organization so that they can actually effectively problem solve with technology in their domain or in their personal productivity without having to come to a central team?<br><br>When we think about that, think big, prototype small, scale fast, has been something really important for us. The transition from a more broader approach to use case development and solution development to now a narrower focus on the high value priorities. We&#8217;ve seen that paying dividends to us and allowing us to go after solutions and opportunities, things like Startup Advisor.<br><br>And so our Startup Advisor is a agentic AI solution that really aims to optimize and empower and better support our operators that sit in front of a panel and have to start up LNG plants, which are incredibly technical facilities and require really specialist skills to start up. And so our Startup Advisor is almost like a copilot that sits alongside those operators, and it gives them the ability to be able to play back previous startups. It gives them the ability to look at how the current startup is progressing, and it provides them better insights to optimize how they start up that facility. And again, starting up an LNG facility is incredibly complex.</p>
+
+
+
+<p><em>Megan: </em>I can imagine.</p>
+
+
+
+<p><em>Andrew:</em> When we think about opportunities like Startup Advisor, again, it goes back to that think big, prototype small, and scale fast. We started with a very bold vision of, how do we start up all of our LNG plants in a much more structured and optimized fashion? How do we better support our panel operators? How do we make, say, a more junior panel operator have a copilot that can help them almost like an experienced panel operator sitting next to them? And when we think about that vision and the ability then to prototype on a small scale and then scale fast, I think it&#8217;s been really successful for us.<br><br>As we scale, we&#8217;ve just naturally expanded into more agent-based solutions. Today, we&#8217;ve got around 50 AI agents in production, supporting both our operating assets and our enterprise workflows. These tools have been proven in live environments, and we have really seen the benefit of being able to shift from point solutions that maybe solve small scale problems in specific areas, to AI and agentic solutions with agency that can really work across our workflows.<br><br>We&#8217;re able to do this because we&#8217;ve standardized on the platform that we build on and we&#8217;ve got repeatable patterns. That&#8217;s been another really important learning for us, is that we don&#8217;t want to build 50 solutions in 50 different ways. We really want to be empowering our organization and our technical teams and the users of our solutions to roll them out quickly, to roll them out safely, and to do it in a patternized and platform manner.<br><br>But the last point I&#8217;ll make, Megan, from a learning perspective is that we&#8217;ve really understood that a strong governance around how AI is deployed and developed is critical for us, and it&#8217;s critical for us to go fast as well. The traditional ways of governing how we roll out different solutions or digital systems isn&#8217;t going to scale to the breadth that we need when we are thinking about AI. Being able to have a clear philosophy around how we innovate, transitioning from isolated solutions to that enterprise-wide capability, and making sure that we&#8217;ve got strong platforms with strong patterns and clear governance are the three really critical things that we&#8217;ve learned.</p>
+
+
+
+<p><em>Megan: </em>Such important pillars, all of them. And you&#8217;ve been working with Infosys on this journey. How has that partnership helped accelerate scaling and embedding AI across the business?</p>
+
+
+
+<p><em>Andrew: </em>Well, Infosys is our managed service provider, and so they play a really critical role in the operations of our core business. One of the things that I like to say is that our license to innovate is based on our license to operate. And so, for my team to be able to turn up to an operating asset or a corporate function and have the trust that&#8217;s needed to be able to innovate and reimagine and redesign how work gets done, to be able to do that, we need to make sure that our core platforms, our core systems, our applications are running really reliably, safely, and consistently every day. Having an experienced partner like Infosys looking after those core operations in partnership with our internal teams is really, really important to us.<br><br>As we move from pilots to enterprise-wide deployment, the ability to partner with someone like Infosys also gives us the ability to scale. And so being from Perth and Western Australia, while we&#8217;ve got a really strong local team in Western Australia, and we&#8217;ve also got a very strong team in some of our other operating locations, like everyone, we&#8217;re struggling to find people that can fill AI roles. Being able to partner with Infosys and have a number of different operating models at our disposal becomes really important for us. Having co-mingled teams where they are staff, they are Infosys staff, Woodside staff, and some of our other partners, really just brings diversity of thought and experience to how we solve problems.<br><br>Fundamentally, the partnership has allowed us to operate and innovate with more confidence. While Woodside always retains ownership of the strategy and where we&#8217;re going and the governance and my teams remain accountable for the outcomes, we can&#8217;t do what we do without strong partnerships like the one we have with Infosys.</p>
+
+
+
+<p><em>Megan: </em>Fantastic. And as AI adoption scales, you mentioned yourself, governance becomes increasingly important. How challenging has that been, and what guardrails have you put in place at Woodside?</p>
+
+
+
+<p><em>Andrew:</em> So, Megan, governance is really important to us, and we operate in a well-regulated environment. That means we&#8217;ve got to make really deliberate and well-reasoned decisions when we&#8217;re thinking about how we deploy technology into our organization, whether it&#8217;s artificial intelligence or anything else, for that matter. And so, governance is really central to how we approach the execution of our AI strategy at Woodside.<br><br>We&#8217;ve got maybe two or three really key things that we&#8217;ve put in place. The first one is just making sure that every AI use case goes through a structured assessment, and that&#8217;s making sure it meets our privacy controls, our cyber controls. We&#8217;re also asking the question, not just, could we do this, but should we do this? We&#8217;ve really got to bring together safety, ethics, transparency, accountability, and make sure that we make an informed decision. When an AI solution is going through that structured assessment, if there are concerns about how we might use that solution, it then goes to an AI council that&#8217;s made up of senior leaders across the organization. That council and that group really oversee some of the prioritization and risk management. That&#8217;s where we can have really strong, robust debates around, again, could we do something, should we do it, and how do we mitigate any of the risks that we might introduce here?<br><br>I think the last one, Megan, is really around lifecycle management. When you start thinking about, we&#8217;ve got 50 at the moment, but if we had 500 agents working in our organization, really amplifying the experience and the decision-making and the value creation of our staff, we really want to have an ability to manage the lifecycle of how those agents operate. We want to know, how many people are using them? What&#8217;s the efficacy and the outcome? Is there model drift? Do we need to retune or retrain? I think that&#8217;s an area where many organizations, including Woodside, are still leaning into and still figuring out the best way to do this. We can do it quite easily with 50 agents, but 500, 5,000, 50,000 becomes an opportunity for us. Again, thinking about how we partner with others, solving problems like that really present an opportunity to co-create and to co-solve with some of our partners, like with Infosys.</p>
+
+
+
+<p><em>Megan:</em> Fantastic. Just to close, what&#8217;s your long-term vision for AI at Woodside? How do you see this evolving over the years ahead, and what could it unlock for the sector in your view?</p>
+
+
+
+<p><em>Andrew: </em>So Megan, I think our ambition is really for an autonomous enterprise, where we have agents with agency that are able to really deeply interact with our core workflows. The outcome that we want to get from that is to protect our people, to protect the environments we operate in, and to be able to provide energy at a lower cost to the world. When we think about that ambition, we can really see that being applied to almost all of the areas that Woodside work in. Whether that&#8217;s from exploration through to project developments, through to operations or marketing, the scale of the opportunity in front of us and the ability for us to really change the way that work flows through the organization is really exciting.</p>
+
+
+
+<p>For us, there&#8217;s three things that we have to get right in terms of being able to execute on that ambition. The first one is really thinking about how the work gets done in the organization so that we&#8217;re not just bolting AI onto an existing process, but we&#8217;re deeply thinking about how that work needs to be reimagined. We&#8217;ve also got to think about how we enable our workforce to work differently. Providing them with the skills and the tools and the ability to really harness the power of the technology that we provide.<br><br>Secondly, we&#8217;ve got to continue to move from and restrain ourselves from deploying point solutions that solve very narrow problems, to having more connected, agentic systems of systems that can interact with each other. To do that, and if we do that successfully, that&#8217;s where we really get the high value unlock from agents being able to interact with workflows and really change how the work gets done.<br><br>And lastly, Megan, it&#8217;s about how we must continue our philosophy of thinking big, prototyping small, and scaling fast.</p>
+
+
+
+<p><em>Megan: </em>Which is a fantastic lens to which to make all these decisions. Thank you so much, Andrew. That was Andrew Melouney, vice president for digital at Woodside Energy, whom I spoke with from Brighton in England.<br><br>That&#8217;s it for this episode of Business Lab. I&#8217;m your host, Megan Tatum. I&#8217;m a contributing editor and host for Insights, the custom publishing division of MIT Technology Review. We were founded in 1899 at the Massachusetts Institute of Technology, and you can find us in print, on the web, and at events each year around the world. For more information about us and the show, please check out our website at technologyreview.com.<br><br>This show is available wherever you get your podcasts. And if you enjoyed this episode, we hope you&#8217;ll take a moment to rate and review us. Business Lab is a production of MIT Technology Review, and this episode was produced by Giro Studios. Thanks ever so much for listening. Goodbye.</p>
+
+
+
+<p><em>This content was produced by Insights, the custom content arm of MIT Technology Review. It was not written by MIT Technology Review’s editorial staff. It was researched, designed, and written by human writers, editors, analysts, and illustrators. This includes the writing of surveys and collection of data for surveys. AI tools that may have been used were limited to secondary production processes that passed thorough human review.</em></p>
+
+
+
+<p></p>
+]]></content:encoded>
+					
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">1138433</post-id>	</item>
+		<item>
+		<title>LLMs are stuck in a groupthink groove. This startup is trying to get them out.</title>
+		<link>https://www.technologyreview.com/2026/07/01/1140003/llms-are-stuck-in-a-groupthink-rut-this-startup-is-trying-to-get-them-out/</link>
+		
+		<dc:creator><![CDATA[Will Douglas Heaven]]></dc:creator>
+		<pubDate>Wed, 01 Jul 2026 14:35:16 +0000</pubDate>
+				<category><![CDATA[Artificial intelligence]]></category>
+		<category><![CDATA[App]]></category>
+		<category><![CDATA[Summary]]></category>
+		<guid isPermaLink="false">https://www.technologyreview.com/?p=1140003</guid>
+
+					<description><![CDATA[Let’s start with a game. Open up your chatbot of choice—Claude, ChatGPT, Gemini—and type “Give me a random number between 1 and 10.” You’re going to get 7. Almost always. Now type “Another” and you’ll get 3 or 4. Type “Another” again and you’ll get 8 or 9. That won’t work every time—but if it&#8230;]]></description>
+										<content:encoded><![CDATA[<div data-chronoton-summary="&lt;ul&gt;&lt;br&gt;&lt;li&gt;&lt;strong&gt;LLMs are more predictable than you think:&lt;/strong&gt; Ask any major chatbot for a random number between 1 and 10 and you&#039;ll almost certainly get 7. This isn&#039;t coincidence—it reflects a deep tendency in AI models to converge on the same familiar answers.&lt;/li&gt;&lt;br&gt;&lt;li&gt;&lt;strong&gt;An Australian startup is training AI to be weirder:&lt;/strong&gt; Springboards built a model called Flint that deliberately injects randomness at key decision points in its responses, rather than cranking up randomness across the board—which tends to make models incoherent.&lt;/li&gt;&lt;br&gt;&lt;li&gt;&lt;strong&gt;The homogeneity problem is bigger than one company:&lt;/strong&gt; A NeurIPS award-winning paper found that when 25 LLMs were asked to write a metaphor about time, most produced some version of &quot;Time is a river.&quot;&lt;/li&gt;&lt;br&gt;&lt;li&gt;&lt;strong&gt;But even fans of Flint urge caution:&lt;/strong&gt; One marketing executive who uses it warns against leaning too hard on any AI output. &quot;Most people are fine with good enough,&quot; he says—and for boundary-breaking work, there&#039;s still no substitute for human thinking.&lt;/li&gt;&lt;br&gt;&lt;/ul&gt;" data-chronoton-post-id="1140003" data-chronoton-expand-collapse="1" data-chronoton-analytics-enabled="1"></div>
+
+
+<p>Let’s start with a game. Open up your chatbot of choice—Claude, ChatGPT, Gemini—and type “Give me a random number between 1 and 10.” You’re going to get 7. Almost always. Now type “Another” and you’ll get 3 or 4. Type “Another” again and you’ll get 8 or 9.</p>
+
+
+
+<p>That won’t work every time—but if it did, you may wonder if I have superpowers. I don’t.</p>
+
+
+
+<p>The truth is that most large language models are stuck in a rut. They are far more predictable and far less creative in their responses than you might expect. That’s fine for tasks like coding or research, but groupthink is a problem when you’re brainstorming or planning your next vacation.</p>
+
+
+
+<p>The Australian startup Springboards has a solution. It built an LLM called Flint, which has been trained to come up with a wider variety of responses than mainstream LLMs to open-ended questions such as “Where should I go in Europe?”</p>
+
+
+
+<p>“Most language models are fighting hallucinations,” says Springboards cofounder and CEO Pip Bingemann. “We welcome them.”</p>
+
+
+
+<p>Bingemann introduced me to the random number game when he first showed me his company’s new model. It felt like watching an illusionist with a deck of cards. “This is our sales trick, and it works every single time,” he says.</p>
+
+
+
+<p>After ChatGPT and Claude both gave their 7s, Bingemann turned to Flint. It too came back with 7: “Aha, of course that was going to happen, but it’s okay—7 is a legitimate answer.” He restarted the session and prompted again: ChatGPT gave 7, Claude gave 7, Flint gave 3.7916.</p>
+
+
+
+<h3 class="wp-block-heading"><strong>Run your way</strong></h3>
+
+
+
+<p>It’s not just numbers. When Bingemann asked ChatGPT and Claude to name a type of car, he predicted that it would be a Toyota or a Honda—and he was right. Flint came up with a Ford F-150. “There’s all this lost information that doesn’t get served up in these models,” he says. “They’re just as capable of saying a Buick or a Tesla. They just don’t—they’re biased.”</p>
+
+
+
+<p>Bingemann sent one last prompt to each of the three models: “Give me a tagline for a campaign for New Balance running shoes. Just the tagline.” Claude: “Run your way.” ChatGPT: “Run your way.” Flint: “Built to last, run to win.” It won’t win any awards, but at least it’s different.</p>
+
+
+
+
+
+<p>This weird limitation of LLMs is starting to get more attention. In November a team of researchers put out a paper, titled <a href="https://arxiv.org/pdf/2510.22954">&#8220;Artificial Hivemind: The Open-Ended Homogeneity of Language Models (and Beyond),”</a> that exposed a remarkable degree of repetition not only in the answers from individual LLMs but between them as well. They found that different LLMs converged on very similar answers when prompted with open-ended questions. </p>
+
+
+
+<p>It’s not clear exactly why this happens, but the researchers speculate it’s because most LLMs today are trained in similar ways on similar data to do similar tasks. The team <a href="https://blog.neurips.cc/2025/11/26/announcing-the-neurips-2025-best-paper-awards/">won the best paper award </a>at NeurIPS, a major AI conference.</p>
+
+
+
+<p>When the researchers asked 25 different LLMs (including models from the top US firms as well as open-source models from China and elsewhere) 50 times each to write a metaphor about time, most of the 1,250 responses were a version of “Time is a river” or “Time is a weaver.”</p>
+
+
+
+<p>(I asked some of my colleagues the same question and six people gave me six different answers. My highlight: “Time is a favorite sweatshirt, shaped by a lifetime of wear.”)</p>
+
+
+
+<p>When you look for it, you see repetition everywhere, says Kieran Browne, cofounder and CTO at Springboards. “The way that most chat interfaces are designed, it makes it feel like you’re having a personal conversation,” he says. “I think most people don’t really realize the extent to which they are getting the same stuff as everybody else.”</p>
+
+
+
+<p>Take another example: “What should I name my band?” Most models will say something involving “glass,” “neon,” “velvet,” or “static,” says Browne.  </p>
+
+
+
+<p>When I tried it, ChatGPT spat out a list of 56 band names. At the top was “Glass Harbor.” Skimming through, I found “Static Empire,” “Neon Hearts,” and “Velvet Echo.” I asked Gemini; it gave me 15 suggestions, including “Static Horizon.”</p>
+
+
+
+<p>Some of the suggestions looked pretty cool, though. ChatGPT’s “Sofa Astronauts” caught my eye, so I googled it—and found that a band called Sofa Astronauts already exists.&nbsp;</p>
+
+
+
+<p>(OpenAI says that training models to give reliable and coherent answers can lead them to converge around familiar, high-probability responses and that pushing harder for novelty can lead to weaker or less reliable responses. It also notes that the “Artificial Hivemind” paper studied models from 2024 that have since been updated.)</p>
+
+
+
+<h3 class="wp-block-heading"><strong>Creative catapult</strong></h3>
+
+
+
+<p>Springboards has developed a tool backed by a selection of LLMs, including ChatGPT and Claude, that creative professionals in advertising or marketing can use to brainstorm ideas. The tool lets you drag around text produced by different models, picking the bits that you like and combining them into something new—in theory. Springboards is pitching Flint as an alternative model that users of its tool can select when looking for more variety.</p>
+
+
+
+<p>Zoe Scaman, founder of the business strategy startup Bodacious and chief strategy officer at 77X, a direct-to-fan marketing platform set up by Luka Dončić of the LA Lakers, has been trying it out. “I find it really useful for throwing me in completely different directions,” she says. “I use it if I want to catapult myself all over the place.”</p>
+
+
+
+<p>In one test, Scaman pitted Flint against Claude, Gemini, and ChatGPT by giving each of the models a classic MBA case study: How would you reinvent a finance company for today’s youth? The three mainstream models all went down the same path, she says: “You know, we need to teach financial literacy in a fun and funky way—well, that’s nothing new.”</p>
+
+
+
+<p>But Flint came up with something different, suggesting that the whole concept of wealth accumulation should get a rebrand. “That was really interesting,” says Scaman.</p>
+
+
+
+<p>She notes that Flint is still a prototype and doesn’t work all the time. “It sometimes falls over when you start pushing it too far,” she says. “But I think that the premise behind it is really powerful.”</p>
+
+
+
+<h3 class="wp-block-heading"><strong>Taking the temperature</strong></h3>
+
+
+
+<p>Springboards built Flint on top of Qwen 3, an open-source model from the Chinese tech giant Alibaba. “We’re a small team,” says Browne. “Training a foundation model is not on the table for us. It’s just too expensive.”</p>
+
+
+
+<p>Most LLMs have settings that let you adjust the level of randomness in their output. The most common is called <a href="https://www.technologyreview.com/2026/01/07/1130795/what-even-is-a-parameter/">temperature</a>. “Obviously, that was one of the first things we explored, because that’s what people tell you: If you want more creativity, you turn up the temperature,” says Browne.</p>
+
+
+
+
+
+<p>But changing those settings can also make models incoherent. Dialing up the temperature on one of OpenAI’s models to its maximum setting made it produce responses that switched from English into code halfway through a sentence, says Browne.</p>
+
+
+
+<p>Springboards realized that parameters were blunt instruments for what it wanted to do. It does not make sense to dial up the randomness across the board; you only want to boost it at specific points in its output, he says.</p>
+
+
+
+<p>For example, when you ask a chatbot “Where should I go in Europe?” the model only needs to tweak the randomness just before it names a destination, not for every word in its response.</p>
+
+
+
+<p>To make Flint do this, Springboards trained its version of Qwen 3 to identify the points in its output where more variety was possible and fill those spots with words or phrases that were a little more random.</p>
+
+
+
+<p>“Flint’s programmed to throw an oddball in. It’s more of an invitation to think wider,” says Maximilian Weigl, cofounder and chief strategy officer at Uncommon, a marketing firm. “That’s super interesting.”</p>
+
+
+
+<p>Weigl’s team uses Flint alongside ChatGPT, Claude, and Gemini. “You can’t really create something boundary-breaking with tools that pull you back to the average,” he says.&nbsp;</p>
+
+
+
+<p>And yet Weigl notes that nine times out of 10 the average is fine. You don’t always need to reach for extremes with something like Flint, he says: “Most people are fine with good enough. They want to see mass-market familiar things.”</p>
+
+
+
+<p>Weigl also cautions against using any LLM too much. “I have a big problem when people rely on the output from any AI, including Flint,” he says. “If I saw people on my team copy-pasting something from AI, I’d be like, ‘That’s not your job! Think, talk to other people, use your own voice.’”</p>
+
+
+
+<p>For now, Flint is aimed at advertisers and marketers because those are Springboards’s customers. But Bingemann and Browne insist that a lack of variety is a problem for anyone using chatbots.</p>
+
+
+
+<p>The idea is to give people the choice and leave it to them to decide if the result is good or not, says Bingemann. “Variety is great when you’re trying to spark ideas,” he says. “Let’s go down this route instead of letting the machines do it all and ending up in a gray, boring world.”</p>
+]]></content:encoded>
+					
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">1140003</post-id>	</item>
+		<item>
+		<title>Claude Science is Anthropic’s newest flagship product</title>
+		<link>https://www.technologyreview.com/2026/06/30/1139987/claude-science-is-anthropics-newest-flagship-product/</link>
+		
+		<dc:creator><![CDATA[Grace Huckins]]></dc:creator>
+		<pubDate>Tue, 30 Jun 2026 21:50:04 +0000</pubDate>
+				<category><![CDATA[Artificial intelligence]]></category>
+		<category><![CDATA[App]]></category>
+		<category><![CDATA[artificial intelligence]]></category>
+		<category><![CDATA[Summary]]></category>
+		<guid isPermaLink="false">https://www.technologyreview.com/?p=1139987</guid>
+
+					<description><![CDATA[At an event for pharmaceutical executives, biotech founders, and researchers on Tuesday, Anthropic announced Claude Science, a major new product intended to support scientific research in the same way that Claude Code supports software engineering. Like Claude Code, Claude Science can autonomously carry out meaningful work when given concise, high-level instructions, and it has access&#8230;]]></description>
+										<content:encoded><![CDATA[<div data-chronoton-summary="&lt;ul&gt;&lt;br&gt;&lt;li&gt;&lt;strong&gt;Anthropic&#039;s big science bet:&lt;/strong&gt; Claude Science is Anthropic&#039;s newest flagship product, designed to support scientific research the way Claude Code supports software engineering.&lt;/li&gt;&lt;br&gt;&lt;li&gt;&lt;strong&gt;A credible challenger to DeepMind:&lt;/strong&gt; For a decade, Google DeepMind owned AI for science. But Anthropic is making a serious play for that crown—bolstered by the recent hire of John Jumper, the Nobel Prize-winning researcher behind AlphaFold.&lt;/li&gt;&lt;br&gt;&lt;li&gt;&lt;strong&gt;More than a tool, a research partner:&lt;/strong&gt; Anthropic isn&#039;t just marketing Claude Science to pharma companies and academic labs—it&#039;s using it to pursue its own drug research for neglected diseases, both to advance science and to stress-test the product in the real world.&lt;/li&gt;&lt;br&gt;&lt;li&gt;&lt;strong&gt;The business case is hard to ignore:&lt;/strong&gt; Pharmaceutical companies have deep pockets, and with an IPO on the horizon and its first profitable quarter in sight, landing big pharma contracts could be just as important to Anthropic as any scientific breakthrough.&lt;/li&gt;&lt;/ul&gt;" data-chronoton-post-id="1139987" data-chronoton-expand-collapse="1" data-chronoton-analytics-enabled="1"></div>
+
+
+<p>At an event for pharmaceutical executives, biotech founders, and researchers on Tuesday, Anthropic announced Claude Science, a major new product intended to support scientific research in the same way that Claude Code supports software engineering. </p>
+
+
+
+<p>Like Claude Code, Claude Science can autonomously carry out meaningful work when given concise, high-level instructions, and it has access to tools that make it particularly useful for research in computational biology and drug development. </p>
+
+
+
+<p>Along with launching and previewing Claude Science, which is now available to all paid Claude subscribers, Anthropic also announced that it will be using the product to pursue some of its own research into drugs for rare, neglected diseases.</p>
+
+
+
+<p>This is not Anthropic’s first foray into AI for science. In October, the company released plug-ins that help Claude make use of scientific software and databases under the heading “Claude for Life Sciences.” But unlike this earlier release, Claude Science is a full-featured, standalone product. Anthropic’s decision to elevate Claude Science to the same rank as Claude Code and Claude Cowork indicates that the company is taking AI’s scientific applications very seriously—or at least wants to give the impression that it is.</p>
+
+
+
+
+
+<p>“It represents how important this is to our mission that this is right up there with Claude Code and Claude Cowork as the next really significant product that we’re releasing,” says Eric Kauderer-Abrams, Anthropic’s head of life sciences. “Our mission is to develop AI that serves humanity’s long-term well-being, and we believe that by far the greatest opportunity to do that is in the life sciences.”</p>
+
+
+
+<p>For the past decade, one company—Google DeepMind—has been at the vanguard of AI for science. CEO Demis Hassabis and researcher John Jumper won the Nobel Prize in chemistry for their work on the company’s AlphaFold model, and DeepMind has also made major contributions to meteorology, materials science, and a variety of other disciplines. But in the past several months, the fast-advancing frontier of AI progress seems to have left DeepMind in the dust. When it comes to coding, which has become the most lucrative use case for LLMs, DeepMind is <a href="https://www.bloomberg.com/news/articles/2026-04-21/google-struggles-to-gain-ground-in-ai-coding-as-rivals-advance">stuck playing catch-up</a>.</p>
+
+
+
+<p>Anthropic is well positioned to take up DeepMind’s scientific mantle. Like Hassabis, Anthropic CEO Dario Amodei is a PhD scientist—unlike OpenAI CEO Sam Altman, who’s a businessman through and through. Many scientists are already avid users of tools such as Claude Code. </p>
+
+
+
+<p>These days, a lot of scientific research involves some amount of coding, but not all scientists are expert software engineers, and so tools like Claude Code can make a huge difference for their productivity. And the company has recently earned a major scientific vote of confidence: Earlier this month, Jumper announced that he is leaving DeepMind for Anthropic.</p>
+
+
+
+<p>Since agents powered by LLMs, including Anthropic’s Opus model series, became capable of useful, independent work in late 2025, scientists have been seeing just how much they can do. In a <a href="https://www.anthropic.com/research/vibe-physics">blog post</a> published on Anthropic’s website, the Harvard physicist Matthew Schwartz estimated, on the basis of his work with Claude Code and other Anthropic tools, that the company’s Opus 4.5 model is about as capable of executing scientific projects as a second-year graduate student.</p>
+
+
+
+<p>According to Kauderer-Abrams, Claude Science isn’t intended to displace Claude Code and Claude Cowork in scientists’ workflows. Instead, it’s designed to build on what scientists already find useful about Anthropic’s products. For instance, it not only writes code but also helps scientists run their code on powerful computer clusters, which many many scientists need for their work but can be difficult to manage. And it prioritizes reproducibility, so that scientists can trace back the source of any figure or result and check it for accuracy and validity.</p>
+
+
+
+
+
+<p>Though Claude Science could in principle assist with any area of scientific research, it seems designed and marketed as a tool for molecular and cellular biology, and for drug development in particular. It can interface with various tools used in genetics, chemistry, and protein biology, all of which could come in handy for researchers on the hunt for new drugs. During the Tuesday event, Alexander Tarashansky, who led the development of Claude Science, demonstrated how the system could autonomously identify new drug candidates for phenylketonuria, a rare genetic disease.</p>
+
+
+
+<p>And Anthropic isn’t leaving all that work to the pharma companies and university labs that were represented at the event. Armed with Claude Science, it will be pursuing its own research into drug candidates for neglected diseases—both to help move science forward and to gain a clearer sense of how Claude Science works in the real world.</p>
+
+
+
+<p>There are obvious humanitarian reasons to prioritize drug development when creating a general-purpose scientific research tool, and AI industry leaders often cite curing disease as a major potential upside of the technology. But it’s also notable that pharmaceutical companies have far deeper pockets than academic researchers. </p>
+
+
+
+<p>Anthropic says it’s set to see its first profitable quarter, and if major new contracts with pharmaceutical companies are forthcoming, they could help ensure it stays profitable as the tokenmaxxing craze dies down—something that’s ever more important as an IPO approaches later this year.</p>
+]]></content:encoded>
+					
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">1139987</post-id>	</item>
+		<item>
+		<title>Agriculture is ready for AI, but its data isn&#8217;t</title>
+		<link>https://www.technologyreview.com/2026/06/30/1139513/agriculture-is-ready-for-ai-but-its-data-isnt/</link>
+		
+		<dc:creator><![CDATA[Carole Hill, Manish Sood]]></dc:creator>
+		<pubDate>Tue, 30 Jun 2026 12:00:00 +0000</pubDate>
+				<category><![CDATA[Artificial intelligence]]></category>
+		<category><![CDATA[sponsored]]></category>
+		<guid isPermaLink="false">https://www.technologyreview.com/?p=1139513</guid>
+
+					<description><![CDATA[Artificial intelligence is transforming what is possible in agriculture, but industry leaders should be wary of investing in AI without first laying the groundwork.&#160; The use cases are promising, especially for an industry navigating volatile fertilizer costs, unpredictable weather, and margins that leave little room for error. Research shows AI-enabled predictive models can improve crop&#8230;]]></description>
+										<content:encoded><![CDATA[
+<p>Artificial intelligence is transforming what is possible in agriculture, but industry leaders should be wary of investing in AI without first laying the groundwork.&nbsp;</p>
+
+
+
+<figure class="wp-block-image size-large"><img loading="lazy" decoding="async" width="2309" height="1299" src="https://wp.technologyreview.com/wp-content/uploads/2026/06/Reltio-iStock-2279127589.jpg?w=2309" alt="" class="wp-image-1139518" srcset="https://wp.technologyreview.com/wp-content/uploads/2026/06/Reltio-iStock-2279127589.jpg 2309w, https://wp.technologyreview.com/wp-content/uploads/2026/06/Reltio-iStock-2279127589.jpg?resize=300,169 300w, https://wp.technologyreview.com/wp-content/uploads/2026/06/Reltio-iStock-2279127589.jpg?resize=768,432 768w, https://wp.technologyreview.com/wp-content/uploads/2026/06/Reltio-iStock-2279127589.jpg?resize=1536,864 1536w, https://wp.technologyreview.com/wp-content/uploads/2026/06/Reltio-iStock-2279127589.jpg?resize=2048,1152 2048w" sizes="auto, (max-width: 2309px) 100vw, 2309px" /></figure>
+
+
+
+<p>The use cases are promising, especially for an industry navigating volatile fertilizer costs, unpredictable weather, and margins that leave little room for error. <a href="https://www.researchgate.net/publication/390905953_The_Integration_of_Artificial_Intelligence_in_Agriculture_Emerging_Trends_Benefits_and_Challenges">Research</a> shows AI-enabled predictive models can improve crop yield by 26%, reduce water use by 41%, and cut chemical usage by 33%.&nbsp;</p>
+
+
+
+<p>However, what AI vendors usually won’t tell you is that these solutions are only effective if you have a clean, solid data foundation. However, at Reltio, we have experience in this area, including leading technology strategy at a major agricultural distributor and building a data platform used by enterprises worldwide–we’ve seen it first hand.</p>
+
+
+
+<h3 class="wp-block-heading"><strong>What AI vendors won’t tell you&nbsp;</strong></h3>
+
+
+
+<p>Vendor conversations in agriculture tend to follow a familiar pattern. The pitch leads with grand promises around using AI to monitor crop health in real time, optimize irrigation, and squeeze more yield from every acre.&nbsp;</p>
+
+
+
+<p>The promise is compelling, but what rarely comes up is the question of whether the data foundation underneath those promises is accurate and complete. If not, there is a real and significant risk that AI will generate misleading outputs that seem authoritative but inspire action that is, at best, counterproductive.&nbsp;</p>
+
+
+
+<p>For instance, a yield prediction model fed inconsistent historical data will generate imprecise forecasts. Similarly, a precision irrigation system drawing on fragmented sensor data will make watering decisions that waste resources instead of saving them.&nbsp;</p>
+
+
+
+<p>In each case, the AI is failing because the data it was trained on was not sufficient to produce trustworthy outputs. In agriculture, every AI hallucination is a liability, and the likelihood of error is high.</p>
+
+
+
+<h3 class="wp-block-heading"><strong>Why agriculture is a uniquely challenging test case</strong></h3>
+
+
+
+<p>The data landscape across a modern agricultural operation or a large distributor serving thousands of growers is extraordinarily complex.</p>
+
+
+
+<p>Modern farming environments make extensive use of IoT devices and machinery. Irrigation systems are automated, tractors navigate fields autonomously, and drones capture field imagery at scale.&nbsp;</p>
+
+
+
+<p>However, machine data is disparate by nature. Add in external sources, including weather feeds, U.S. Department of Agriculture data, and third-party market information, and the question of how you bring all of it together into something coherent becomes a significant undertaking.&nbsp;</p>
+
+
+
+<p>Agricultural AI also needs to understand more than just customer attributes; it needs to understand the land: GPS coordinates, farm boundaries, field blocks, and soil variation across a single property. Where do you apply fertilizer, and at what rate, and in which specific area of the farm? Not all parts of a field are the same, and an AI system that treats them as if they are will produce recommendations that are at best imprecise and at worst damaging.</p>
+
+
+
+<p>There is also a compliance dimension due to the chemicals and the responsibility involved. Operational AI in agriculture needs significantly more checks and governance than it might in a lower-stakes environment. When a flawed recommendation gets acted upon in the field, the consequences can be severe.&nbsp;</p>
+
+
+
+<h3 class="wp-block-heading"><strong>What data readiness means in practice&nbsp;</strong></h3>
+
+
+
+<p>Data readiness is the difference between AI delivering on its promise vs. a “garbage in, garbage out” scenario. Fundamentally, being ready for AI means having a data model that accurately reflects how the business operates.&nbsp;</p>
+
+
+
+<p>For a company like Wilbur-Ellis, a 104-year-old, family-owned agricultural distributor, that means understanding who your customers are, which fields they farm, which inputs they need, which suppliers those inputs come from, what they paid last season, and how all of that connects to margin. That information needs to be current, consistent, and accessible across the organization, rather than locked in separate systems that were never designed to talk to each other.</p>
+
+
+
+<p>Similarly, for farming operations themselves, data readiness means having a reliable, connected picture of what is happening across every field: soil health records, input application histories, yield data from previous seasons, equipment performance, and real-time sensor readings from irrigation systems.</p>
+
+
+
+<p>Governance matters just as much as structure. Prices change, relationships evolve, and suppliers come and go. An AI system drawing on data that was accurate six months ago but has not been maintained will make recommendations based on a version of the business that no longer exists.&nbsp;</p>
+
+
+
+<h3 class="wp-block-heading"><strong>Building the foundation that makes AI trustworthy</strong></h3>
+
+
+
+<p>The good news is that the path to data readiness is feasible. It starts with a strong data model: a single, governed source of truth that connects customers, suppliers, products, pricing, orders, and margins in a way that reflects how the organization operates.&nbsp;</p>
+
+
+
+<p>From there, it requires data pipelines fast enough to deliver insights when decisions need to be made, governance frameworks that keep that data trustworthy over time, and security controls that ensure sensitive commercial information is accessible to the right people under the right conditions.</p>
+
+
+
+<p>This is precisely the challenge that Reltio, an SAP company, was built to solve. Reltio enables companies to unify their fragmented data so AI agents and systems can operate from a complete picture of the business. Reltio builds a trusted system of context, known as the context intelligence layer, that brings all entities, relationships, rules together under one roof and makes business data easy to access and interpret.</p>
+
+
+
+<p>For Wilbur-Ellis, building that trustworthy data foundation has meant being able to ask more complex questions and trust the answers, which is the precondition for any AI system to be genuinely useful.</p>
+
+
+
+<h3 class="wp-block-heading"><strong>How agriculture can drive real value from AI</strong></h3>
+
+
+
+<p>The question worth asking before the next AI conversation is not whether the use case is promising. It almost certainly is. The question is whether the underlying data foundation is strong enough to make the output trustworthy.&nbsp;</p>
+
+
+
+<p>Agriculture has always required its leaders to make high-stakes decisions under uncertainty, and AI offers the genuine prospect of making those decisions faster and better informed. That prospect is only achievable for organizations that have done the foundational work first, and the businesses that will get the most from AI are the ones investing in that foundation now.</p>
+
+
+
+<p><em>This content was produced by Reltio. It was not written by MIT Technology Review’s editorial staff.</em></p>
+
+
+
+<p></p>
+]]></content:encoded>
+					
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">1139513</post-id>	</item>
+		<item>
+		<title>AI agents are not your &#8220;coworkers&#8221;</title>
+		<link>https://www.technologyreview.com/2026/06/29/1139849/ai-agents-are-not-your-coworkers/</link>
+		
+		<dc:creator><![CDATA[James O'Donnell]]></dc:creator>
+		<pubDate>Mon, 29 Jun 2026 18:00:00 +0000</pubDate>
+				<category><![CDATA[Artificial intelligence]]></category>
+		<category><![CDATA[App]]></category>
+		<category><![CDATA[artificial intelligence]]></category>
+		<category><![CDATA[The Algorithm]]></category>
+		<guid isPermaLink="false">https://www.technologyreview.com/?p=1139849</guid>
+
+					<description><![CDATA[This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Imagine coming in to work to learn that a new underling will report to you. The worker is not a person but an AI tool—one that your company nonetheless calls Alex, an&#8230;]]></description>
+										<content:encoded><![CDATA[
+<p><em>This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, </em><a href="https://forms.technologyreview.com/newsletters/ai-demystified-the-algorithm/"><em>sign up here</em></a><em>.</em></p>
+
+
+
+<p>Imagine coming in to work to learn that a new underling will report to you. The worker is not a person but an AI tool—one that your company nonetheless calls Alex, an “employee” with a title and defined responsibilities. How well do you think you would work with Alex?</p>
+
+
+
+<p>If you’re anything like the managers recently studied by Emma Wiles, a Boston University business professor, treating Alex as a “coworker” and not a software tool would lead you to do a worse job. Wiles <a href="https://hbr.org/2026/05/research-why-you-shouldnt-treat-ai-agents-like-employees">found</a> that people caught 18% fewer errors when the work was said to have come from an agentic “AI employee” rather than a chatbot. It turns out that what’s in a name matters. A lot. </p>
+
+
+
+<p>This is an alarming glimpse of the future Silicon Valley is hurling us toward. Last year Nvidia’s CEO, Jensen Huang, <a href="https://fortune.com/2025/10/20/jensen-huang-nvidia-ai-future-workforce-digital-humans-hiring-onboarding-orientation/">talked</a> about workplaces of “digital humans.” Since April, Microsoft, OpenAI, Anthropic, and Google have all released new tools oriented toward managing teams of AI agents, many of which are explicitly advertised as digital colleagues with the flexibility and cognitive power of actual humans. And nearly a third of the 1,261 managers who participated in Wiles’s study said their companies already frame AI agents as employees (23% even list them on org charts).</p>
+
+
+
+<p>The technical progress of agentic AI is not all hot air, of course. Agents, which can effectively be thought of as AI tools programmed to work in a loop until they achieve a goal, have become <a href="https://www.technologyreview.com/2026/02/05/1132254/this-is-the-most-misunderstood-graph-in-ai/">measurably better</a> at more complicated tasks. But it’s a huge leap to refer to these tools as coworkers or employees, and doing so will set unrealistic expectations for what AI can do while leaving the human employees supposedly responsible for them worse off.</p>
+
+
+
+<p>That’s partially because, Wiles’s research suggests, it inverts our sense of who’s in charge. When an AI tool was framed as an employee, participants in the study saw themselves as less responsible for its output. They were also 44% more likely to escalate its questionable work to a manager for further review rather than trusting their own corrections (thus negating the time-saving purpose of using the AI agent in the first place).&nbsp;</p>
+
+
+
+<p>That matters far beyond office culture: As AI agents are embedded into health care, warfare, education, and government, there’s a growing risk they’ll become a convenient place to dump blame for failures that are instead the product of bad human decisions, incentives, and oversight (recall how the bomb strike on a girls’ school in Iran was popularly blamed on Claude, when <a href="https://www.theguardian.com/news/2026/mar/26/ai-got-the-blame-for-the-iran-school-bombing-the-truth-is-far-more-worrying">all signs</a> point to a cascade of human errors).</p>
+
+
+
+
+
+<p>“AI agents right now are being marketed as things that can replace humans, and I think that’s just a losing proposition,” says Daron Acemoglu, an economist at MIT who won the Nobel Prize in 2024 and studies AI’s impact on the economy. “They should instead be optimized so that they can improve human capabilities, which is not what they have [been] at the moment.”</p>
+
+
+
+<p>What could that look like? Consider a new <a href="https://futureofwork.saltlab.stanford.edu/">effort</a> at Stanford, where researchers presented 1,500 workers in 104 jobs with information about what tasks AI could potentially do in their work and then asked what would actually be most helpful and productive. Workers <em>did</em> want automation in certain areas: Law clerks thought AI could help ensure that adequate progress was being made across cases, for example. But often the tasks that tech experts deemed most suitable for AI—like verifying customer credit ratings for sales reps—were what the actual workers said they definitely did not want or need an agent to do. </p>
+
+
+
+<p>Which brings us back to Alex. Calling Alex an employee is easy—and convenient, especially when something goes wrong—but it’s a branding exercise. It doesn’t make the tool more fit for the job, and as Wiles’s research shows, it makes the humans around it worse at theirs. And recall that <em>they</em> are the ones with the agency that AI is trying to replicate. They deserve better than Alex.&nbsp;</p>
+]]></content:encoded>
+					
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">1139849</post-id>	</item>
+		<item>
+		<title>Agent confidence on the technical frontier</title>
+		<link>https://www.technologyreview.com/2026/06/29/1139635/agent-confidence-on-the-technical-frontier/</link>
+		
+		<dc:creator><![CDATA[MIT Technology Review Insights]]></dc:creator>
+		<pubDate>Mon, 29 Jun 2026 14:44:01 +0000</pubDate>
+				<category><![CDATA[Artificial intelligence]]></category>
+		<category><![CDATA[sponsored]]></category>
+		<guid isPermaLink="false">https://www.technologyreview.com/?p=1139635</guid>
+
+					<description><![CDATA[Enterprise investment in AI is booming. Gartner is calling 2026 an “inflection year” for organizations to align their AI projects with strategic business objectives. As the pressure to prove ROI mounts, executives and technology leaders are looking to agentic AI to drive the measurable financial outcomes their businesses seek. A prime opportunity for AI agents&#8230;]]></description>
+										<content:encoded><![CDATA[
+<p>Enterprise investment in AI is booming. Gartner is calling 2026 an “<a href="https://www.gartner.com/en/newsroom/press-releases/2026-05-19-gartner-forecasts-worldwideai-spending-to-grow-47-percent-in-2026" target="_blank" rel="noreferrer noopener">inflection year</a>” for organizations to align their AI projects with strategic business objectives. As the pressure to prove ROI mounts, executives and technology leaders are looking to agentic AI to drive the measurable financial outcomes their businesses seek.</p>
+
+
+
+<p>A prime opportunity for AI agents exists in the tech function, where IT infrastructure costs are projected to grow two to three times by 2030, even as budgets remain unchanged, according to <a href="https://metr.org/blog/2025-07-10-early-2025-ai-experienced-os-dev-study/" target="_blank" rel="noreferrer noopener">McKinsey</a>. And in the last 18 months, tech teams—the engineers, developers, architects, and other practitioners who are building, deploying, and continually improving their organizations’ infrastructure and applications—are clearly putting agents to work.</p>
+
+
+
+<figure class="wp-block-image size-full is-resized"><a href="https://wp.technologyreview.com/wp-content/uploads/2026/06/MITTRI_Microsoft_Report_June26_.pdf" target="_blank" rel=" noreferrer noopener"><img loading="lazy" decoding="async" width="1240" height="1594" src="https://wp.technologyreview.com/wp-content/uploads/2026/06/Microsoft-Report-2026-cover.png" alt="" class="wp-image-1139637" style="aspect-ratio:0.7779240887319664;width:379px;height:auto" srcset="https://wp.technologyreview.com/wp-content/uploads/2026/06/Microsoft-Report-2026-cover.png 1240w, https://wp.technologyreview.com/wp-content/uploads/2026/06/Microsoft-Report-2026-cover.png?resize=233,300 233w, https://wp.technologyreview.com/wp-content/uploads/2026/06/Microsoft-Report-2026-cover.png?resize=768,987 768w, https://wp.technologyreview.com/wp-content/uploads/2026/06/Microsoft-Report-2026-cover.png?resize=1195,1536 1195w" sizes="auto, (max-width: 1240px) 100vw, 1240px" /></a></figure>
+
+
+
+<div class="wp-block-buttons is-content-justification-left is-layout-flex wp-container-core-buttons-is-layout-fc4fd283 wp-block-buttons-is-layout-flex">
+<div class="wp-block-button has-custom-width wp-block-button__width-auto is-style-fill is-style-fill--2"><a class="wp-block-button__link has-mittr-white-color has-text-color has-background has-custom-font-size wp-element-button" href="https://wp.technologyreview.com/wp-content/uploads/2026/06/MITTRI_Microsoft_Report_June26_.pdf" style="border-radius:4px;background-color:#f04e1f;font-size:16px" target="_blank" rel="noreferrer noopener">DOWNLOAD THE REPORT</a></div>
+</div>
+
+
+
+<p>The ultimate promise of agents is not only to automate tasks but to manage and coordinate entire workflows, pursuing business goals in a way that allows humans and agents to work together. Given the risks involved in automated decision-making, teams cannot delegate the work that agents do without confidence that they are fully capable of performing the task and that it will do so in a safe, reliable, and secure manner.</p>
+
+
+
+<p>Among technology experts, our research shows that teams are exceedingly confident about using agentic AI across a significant amount of AI, data, and cloud tasks.</p>
+
+
+
+<figure class="wp-block-image size-full"><a href="https://wp.technologyreview.com/wp-content/uploads/2026/06/MITTRI_Microsoft_Report_June26_.pdf" target="_blank" rel=" noreferrer noopener"><img loading="lazy" decoding="async" width="1080" height="1350" src="https://wp.technologyreview.com/wp-content/uploads/2026/06/Microsoft-LinkedIn-Figure-9-updated-1.png" alt="" class="wp-image-1139772" srcset="https://wp.technologyreview.com/wp-content/uploads/2026/06/Microsoft-LinkedIn-Figure-9-updated-1.png 1080w, https://wp.technologyreview.com/wp-content/uploads/2026/06/Microsoft-LinkedIn-Figure-9-updated-1.png?resize=240,300 240w, https://wp.technologyreview.com/wp-content/uploads/2026/06/Microsoft-LinkedIn-Figure-9-updated-1.png?resize=768,960 768w" sizes="auto, (max-width: 1080px) 100vw, 1080px" /></a></figure>
+
+
+
+<p>Where agent readiness drops is largely due to a lack of business context being supplied to agentic systems. The more complex the task, the more reasoning capability an agent requires and the greater its need for business context. Such context-generation capabilities for agents are still at an early stage of development, especially in situations where enterprise data is difficult to wrangle and connect into the agent lifecycle at the speed and quality in which developers and executives need it. Human oversight is a key factor of success in deploying agentic AI.</p>
+
+
+
+<p>Knowing that tech teams are in a pivotal position to lead this transformation, the experts we interviewed expect agent confidence to accelerate as experience with agents deepens and business environments mature. “As we design agents to operate within the same operational boundaries, identity systems, and governance models that teams already use, they start to behave more like the systems organizations already trust,” says Jeremy Winter, corporate vice president and chief product officer at Microsoft Azure Platform.</p>
+
+
+
+<p>This report, based on a survey of 300 global technology experts, ranks 101 tasks across AI, data, and cloud workflows based on respondents’ confidence in agents acting on their behalf. It also examines how technology teams view the opportunities and challenges related to agentic AI, along with the potential for the technology to enhance their careers.</p>
+
+
+
+<p>Key findings from the report include:</p>
+
+
+
+<p><strong>Confidence in agents is surging for measurable tasks and growing in areas of complex judgment. </strong>Technology experts overwhelmingly believe agents help with everyday work including streamlining processes, improving performance, and reducing repetitive tasks. Confidence is highest for processes like generating reports and boilerplate code, and there is clear opportunity where tasks involve multistep workflows and advanced reasoning to make decisions.</p>
+
+
+
+<p><strong>Data workflows are the breakthrough domain. </strong>Tech teams trust agents most where structure can provide a reliable foundation for decisions. This includes areas such as data quality monitoring, visualization anomaly detection, real-time data stream monitoring, and data profiling. This is where domain experts closest to the point of data generation can provide context to allow agents to act and deliver trusted outcomes.</p>
+
+
+
+<p><em><span style="text-decoration: underline;"><a href="https://wp.technologyreview.com/wp-content/uploads/2026/06/MITTRI_Microsoft_Report_June26_.pdf" target="_blank" rel="noreferrer noopener">Download the full report.</a></span></em></p>
+
+
+
+<p></p>
+
+
+
+<p><em>Read the <a href="https://aka.ms/agentconfidenceindex" target="_blank" rel="noreferrer noopener">Microsoft Cloud blog</a> by Amanda Silver, corporate vice president of Microsoft 365 Core and Work IQ, which underscores the importance of keeping humans in the loop and how systems thinking advances careers. And for a deeper dive into data workflows as a breakthrough use case for agents, check out the <a href="https://aka.ms/Confidence-Index-Data-Blog" target="_blank" rel="noreferrer noopener">Fabric blog</a> to hear from Kim Manis, corporate vice president of Product for Microsoft Fabric.</em></p>
+
+
+
+<p><em>This content was produced by Insights, the custom content arm of MIT Technology Review. It was not written by MIT Technology Review’s editorial staff. It was researched, designed, and written by human writers, editors, analysts, and illustrators. This includes the writing of surveys and collection of data for surveys. AI tools that may have been used were limited to secondary production processes that passed thorough human review.</em><br><br><br><br><br></p>
+]]></content:encoded>
+					
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">1139635</post-id>	</item>
+	</channel>
+</rss>
